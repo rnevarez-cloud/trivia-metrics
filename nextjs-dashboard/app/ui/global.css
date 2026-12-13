@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.glass-panel {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(30, 41, 59, 0.72);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.14),
+    rgba(255, 255, 255, 0.045)
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 18px 48px rgba(2, 6, 23, 0.28);
+  backdrop-filter: blur(24px) saturate(165%);
+  -webkit-backdrop-filter: blur(24px) saturate(165%);
+}
+
+.glass-tile {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.055);
+  background-image: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.035)
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+}
+
+.glass-tile-indigo {
+  border-color: rgba(165, 180, 252, 0.25);
+  background-color: rgba(99, 102, 241, 0.12);
+}
+
+.glass-tile-emerald {
+  border-color: rgba(110, 231, 183, 0.22);
+  background-color: rgba(16, 185, 129, 0.1);
+}
+
+.glass-tile-amber {
+  border-color: rgba(252, 211, 77, 0.22);
+  background-color: rgba(245, 158, 11, 0.1);
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

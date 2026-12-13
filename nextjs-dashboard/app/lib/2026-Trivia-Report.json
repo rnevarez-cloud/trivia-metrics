@@ -1,0 +1,3065 @@
+{
+  "year": 2026,
+  "events": [
+    {
+      "month": "February",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "People",
+              "question": "Born Isadella Bonfree, what abolitionist and activist for african american civil rights, womens rights, and alcohol temerpence, wrote the famous speech \"Ain't I A Woman?\" HINT: She did not keep her first name or last name. Completely new name.",
+              "guess": "Maya Angelo",
+              "answer": "Sojourner Truth",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 2,
+              "category": "Terms",
+              "question": "What business term represents desirable benefits someone foregoes by choosing one alternative instead of another?",
+              "guess": "Opportunity cost",
+              "answer": "Opportunity cost",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Comics",
+              "question": "Creator of the spirit, what American cartoonist, author, and entrepreneur first coined the term graphic novel and had the awards for achievement in the comics medium named in his honor?",
+              "guess": "IDK",
+              "answer": "Will Eisner",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Sojourner, Opportunity, Spirit",
+              "guess": "American Theme/Motto",
+              "answer": "Mars Rovers",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "In what year did Will Eisner pass away? - 21st Century",
+              "guess": "2007",
+              "answer": "2005",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Current Events",
+              "question": "La Constellation Nightclub caught fire during a New Year's Eve party on on Jan 1st 2026, killing 40 people in what country?",
+              "guess": "Switzerland",
+              "answer": "Switzerland",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Language",
+              "question": "Called a Hen Party or Hen Night in UK, Aus, Ireland, and New Zealand, what name is commonly used for this event in the United States?",
+              "guess": "Bachelorette Party",
+              "answer": "Bachelorette Party",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 6,
+              "category": "Universities",
+              "question": "NASA's Jet Propulsion Laboratory is managed by and administered by what University?",
+              "guess": "UC Berkley",
+              "answer": "Cal Tech",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "In what year was the Jet Propulsion Laboratory founded?",
+              "guess": "1969",
+              "answer": "1938",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Art",
+              "question": "Since Jackson Pollock would often place canvases in floor while creating artwork, what object was imbedded in his works?",
+              "guess": "Cigarettes",
+              "answer": "Cigarettes",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Companies",
+              "question": "What silverware giant started out as a christian perfectionist commune?",
+              "guess": "Oneida",
+              "answer": "Oneida",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Common Bonds",
+              "question": "A 2014 Showtime TV series and cheap popular serial literature produced during 19th century in the UK share what two word name",
+              "guess": "Black Sails",
+              "answer": "Penny Dreadful",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Professional Wrestling",
+              "question": "What Canadian WWE wrestler previously rose to fame as a luchador character named El Generico?",
+              "guess": "Sami Zayn",
+              "answer": "Sami Zayn",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Books",
+              "question": "Ellen Fielding created what character who regularly worried about being eaten by dogs after dying alone in a 1996 novel?",
+              "guess": "Holden Kauffield",
+              "answer": "Bridget Jones",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Olympics",
+              "question": "2022 Winter Olympics was held in what city?",
+              "guess": "Beijing",
+              "answer": "Beijing",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "Norway led the gold medal count for the 2022 Olympics with how many gold medals?",
+              "guess": "36",
+              "answer": "16",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Astronomy",
+              "question": "Caster and Pollux are bright stars located in what constellation?",
+              "guess": "Orion's Belt",
+              "answer": "Gemini",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Pop Culture",
+              "question": "English singer actress and media personality Emma Bunton rose to fame in the mid 1990s using what nickname which was given to her in the group she was part of?",
+              "guess": "Baby Spice",
+              "answer": "Baby Spice",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Military",
+              "question": "The Ford motor company produced thousands of what WWII aircraft at its Willow Run Bomber Plant?",
+              "guess": "B2",
+              "answer": "B24 Liberator",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Baby, Castor, Motor",
+              "guess": null,
+              "answer": "Types of oil",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "At its peak, how many minutes did it take the Willow Run Bomber Plant to produce a B24 Bomber?",
+              "guess": "47",
+              "answer": "59",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "History",
+              "question": "What violent tax protest occurred from 1791 to 1794 in reaction to the federal government imposing its first tax on a domestic product in order to pay revolutionary war debt?",
+              "guess": "Whiskey Rebellion",
+              "answer": "Whiskey Rebellion",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Celebrities",
+              "question": "Saturday Night Live performer Colin Jost is married to which famous actress?",
+              "guess": "Scarlett Johanson",
+              "answer": "Scarlett Johanson",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Musicals",
+              "question": "What musical contains songs With a little bit of luck, get me to the church on time, and I've grown accustomed to her face?",
+              "guess": "My Fair Lady",
+              "answer": "My Fair Lady",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Literature",
+              "question": "Match the characters below from literature with their romantic partners",
+              "guess": null,
+              "answer": null,
+              "points_bet": 15.0,
+              "points_earned": 15.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 71
+        },
+        {
+          "team_name": "TNT",
+          "points": 79
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 66
+        },
+        {
+          "team_name": "New Hampshire Weebs",
+          "points": 64
+        }
+      ]
+    },
+    {
+      "month": "March",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "Terms",
+              "question": "Named after a greek king who fought against Rome what term is applied to a victory gained at such a cost to the victor that it is tantamount to defeat?",
+              "guess": "Melanyan",
+              "answer": "Apyric Victory",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": "Aldabra Giant Tortoise, Asian Elephant, BowheadWhale, Greenland Shark"
+            },
+            {
+              "question_number": 2,
+              "category": "Sports",
+              "question": "What hall of fame baseball player was nicknamed the Georgia Peach?",
+              "guess": "Joey Vatto",
+              "answer": "Ty Cobb",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Plants",
+              "question": "What fruit is a popular meat substitute because of its meaty texture and taste described as similar to pulled pork?",
+              "guess": "Jackfruit",
+              "answer": "Jackfruit",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Greek, Cobb, Fruit",
+              "guess": "Salads",
+              "answer": "Salads",
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "Found in Florida in 2024, what is the world record weight in pounds for the largest jackfruit ever found?",
+              "guess": "72",
+              "answer": "119.99",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Internet",
+              "question": "The carsinization meme centers on the humorous idea that everything eventually evolves into what type of animal?",
+              "guess": "Crab",
+              "answer": "Crab",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Current Events",
+              "question": "What former British royal family member was recently arrested for suspicion of misconduct related to his relationship with Jeffrey Epstein?",
+              "guess": "Prince Andrew",
+              "answer": "Prince Andrew",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 6,
+              "category": "Animals",
+              "question": "What is the longest living vertebrate on Earth?",
+              "guess": "Greenland Shark",
+              "answer": "Greenland Shark",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "A female found in the arctic, oldest greenland shark studied, was estimated to be how old?",
+              "guess": "450",
+              "answer": "392",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Mythology",
+              "question": "In Greek mythology, who kills the gorgan Medusa?",
+              "guess": "Perseus",
+              "answer": "Perseus",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Olympics",
+              "question": "What city was the last US city to host the Winter Olympics?",
+              "guess": "Salt Lake City",
+              "answer": "Salt Lake City",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Landmarks",
+              "question": "Built in NYC in 1902, what famous building was designed by Chicago architect Daniel Burnham to fit into a wedge shaped lot at fifth avenue and broadway?",
+              "guess": "Flatiron Building",
+              "answer": "Flatiron Building",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Plants",
+              "question": "Atropa Beladona one of the most toxic plants in the world is known as what name?",
+              "guess": "Suicide Plant",
+              "answer": "Nightshade",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Food",
+              "question": "Pho is a hot noodle soup brimming with veggies and meat eaten for what meal in Vietnam?",
+              "guess": "Lunch",
+              "answer": "Breakfast",
+              "points_bet": 7.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Flags",
+              "question": "Which flag contains a red and blue yin yang symbol on a white background?",
+              "guess": "South Korea",
+              "answer": "South Korea",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "What year was the South Korean flag adopted?",
+              "guess": "1964",
+              "answer": "1948",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Comics",
+              "question": "With the name derived from English nursery rhyme, what Superman, Batman, and golden-age Green Lantern villain was born on a Monday?",
+              "guess": "Clock King",
+              "answer": "Solomon Grundy",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Music",
+              "question": "Although he was a drummer for Nirvana, who is the lead singer, guitarist, principal songwriter of the Foo Fighters?",
+              "guess": "Dave Grohl",
+              "answer": "Dave Grohl",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Television",
+              "question": "Better Call Saul, an American crime drama, ran from 2015-2022, was a prequel to what other series?",
+              "guess": "Breaking Bad",
+              "answer": "Breaking Bad",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "David, Solomon, Saul",
+              "guess": "Kings",
+              "answer": "Kings/Old Testament/Biblical Figures",
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many episodes of Better Call Saul were made?",
+              "guess": "69",
+              "answer": "63",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Art",
+              "question": "What 18th century English painter was best known for revolutionizing painting of horses and other animals through his rigorous examination of their anatomies?",
+              "guess": null,
+              "answer": null,
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Music",
+              "question": null,
+              "guess": null,
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Literature",
+              "question": "What was the name of the boat in Moby Dick?",
+              "guess": "Piquad",
+              "answer": "Piquad",
+              "points_bet": null,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "States",
+              "question": "Match the states below with their nickname.",
+              "guess": null,
+              "answer": null,
+              "points_bet": 0.0,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 64
+        },
+        {
+          "team_name": "TNT",
+          "points": 76
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 90
+        },
+        {
+          "team_name": "New Hampshire Weebs",
+          "points": "Absent"
+        }
+      ]
+    },
+    {
+      "month": "April",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "Beverages",
+              "question": "Root beer is traditionally using the sarsparilla vine or the root bark of what kind of tree?",
+              "guess": "Star anise",
+              "answer": "Sassafrass",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": "Boxer, Rotary, Slant 6, V-8"
+            },
+            {
+              "question_number": 2,
+              "category": "History",
+              "question": "Joan of Arc led French troops and was executed for heresy during which war?",
+              "guess": "The Crusades",
+              "answer": "The 100 Year War",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Countries",
+              "question": "Who has served as Prime Minister of the United Kingdom since 2024?",
+              "guess": "Kier Starmer",
+              "answer": "Kier Starmer",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many people have served as PM of the UK?",
+              "guess": "69",
+              "answer": "58",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Bible",
+              "question": "Despite shepherds being associated with the birth of Christ, which one of the 4 gospels actually mentions them in association with this event?",
+              "guess": "Matthew",
+              "answer": "Luke",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Sports",
+              "question": "The Toledo Mudhens are currently AAA minor league affiliate of what major league baseball franchise?",
+              "guess": "Cleveland Guardians",
+              "answer": "Detroit Tigers",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 6,
+              "category": "Television",
+              "question": "What Apple TV+ series is based on Isaac Asimov books detailing the fall of the galactic empire and the efforts of certain individuals to preserve the collective knowledge and innovations of humanity?",
+              "guess": "Silo",
+              "answer": "Foundation",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Pies",
+              "guess": null,
+              "answer": "Apple, Shepherd, Mud",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "The first Foundation novel was published in what year?",
+              "guess": "1929",
+              "answer": "1951",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Celebrities",
+              "question": "Which American actress who rose to fame on All That and the Amanda Show later starred in films like What a Girl Wants and Hairspray and has publicly struggled with mental health and substance abuse?",
+              "guess": "Amanda Bynes",
+              "answer": "Amanda Bynes",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Common Bonds",
+              "question": "A cryptic phrase uttered by man who attacked former CBS news anchor Dan Rather anchor in NYC was inspiration for 1984 song what's the frequency kenneth by what alternative rockband?",
+              "guess": "R.E.M",
+              "answer": "R.E.M",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Terms",
+              "question": "As fictional attorney Jackie Childs on Seinfield could tell you, what is native american term for a gathering with dances held by many native american and canadian first nations communities?",
+              "guess": "Powwow",
+              "answer": "Powwow",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Cars",
+              "question": "Primarily used by Portia and Subaru, what  is the type of flat engine configuration where each pair of opposing pistons move inwards and outwards at the same time?",
+              "guess": "Boxer",
+              "answer": "Boxer",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Slang Terms",
+              "question": "According to Urban Dictionary, what word has come to refer to any little cannister that will give you a hit of nitrous oxide?",
+              "guess": "Whippit",
+              "answer": "Whippit",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Geography",
+              "question": "What name is given to a series of underwater plateus southeast of the island of Newfoundland on the North American continental shelf which are considered richest fishing grounds on earth?",
+              "guess": "Azores",
+              "answer": "Grand Banks",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Dogs",
+              "guess": "Boxer, Whippit, Newfoundland",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "According to the American Kennel Club, a male Newfoundland dog can weigh up to how many pounds?",
+              "guess": "150",
+              "answer": "150",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Mythology",
+              "question": "The wife of Odin in Norse mythology gives us the name of which day of the week?",
+              "guess": "Friday",
+              "answer": "Friday",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Animation",
+              "question": "What American animator and producer created classic cartoons such as adventures of rocky and bullwinkle and george of the jungle as well as creating the mascots for captain crunch and quake cereals?",
+              "guess": "Hanna-Barbera",
+              "answer": "Jay Ward",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Before and After",
+              "question": "A signature song by Celine Deon about a 1954 Marlon Brando crime drama that won the best picture and best actor academy awards.",
+              "guess": "Power of Love All Along the Waterfront",
+              "answer": "My Heart Will Go On The Waterfront",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "What is the total of academy awards won by Marlon Brando and the number of grammy awards won by Celine Deon?",
+              "guess": "40",
+              "answer": "7",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Olympics",
+              "question": "In what country did curling emerge in the 16th century?",
+              "guess": "Russia",
+              "answer": "Scotland",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Commercials",
+              "question": "What restaurant chains of commercials feature group of aunties who ask \"have you eaten yet\"?",
+              "guess": "Panda Express",
+              "answer": "Panda Express",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "People",
+              "question": "The majority of the ethnic group known as the Pennsylvania dutch are from what modern day country?",
+              "guess": "Germany",
+              "answer": "Germany",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Baseball",
+              "question": "1D 2B 3E 4C 5F 6A",
+              "guess": null,
+              "answer": null,
+              "points_bet": 15.0,
+              "points_earned": 15.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 75
+        },
+        {
+          "team_name": "TNT",
+          "points": 88
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 95
+        },
+        {
+          "team_name": "New Hampshire Weebs",
+          "points": 87
+        }
+      ]
+    },
+    {
+      "month": "May",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "History",
+              "question": "What future American president represented British soldiers who were charged in the Boston Massacre?",
+              "guess": "John Adams",
+              "answer": "John Adams",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": "Drakulon, Krypton, Tamaran, Thanagar"
+            },
+            {
+              "question_number": 2,
+              "category": "Military",
+              "question": "What WWII battleship, largest built by Germany, became subject of relentless pursuit by British Royal Navy in 1941 after it sank the HMS Hood and damaged the HMS Prince of Wales?",
+              "guess": "Lusitania",
+              "answer": "Bismark",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Religion",
+              "question": "Prior to his conversion to Christianity, St. Paul watched over the garments for the participants in the stoning to death of what future saint?",
+              "guess": "St. Bruno",
+              "answer": "St. Stephen",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "U.S. Capitals",
+              "guess": null,
+              "answer": "Boston, Bismark, St. Paul",
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "The Epistles of Paul make up how many books in new testament?",
+              "guess": "13",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Astronomy",
+              "question": "What two word name is given to the area around a singularity from which nothing, not even light, can escape the gravitational pull?",
+              "guess": "Event Horizon",
+              "answer": "Event Horizon",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Sports",
+              "question": "What Disney character's name is used for snowboarding stance in which right foot is forward on board and left foot is back?",
+              "guess": "Johnny Tsunami",
+              "answer": "Goofy",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 6,
+              "category": "Food",
+              "question": "While Oreo cookies are one of the most popular cookies in the world, they were an imitation of what sandwich cookie?",
+              "guess": "Hydrox",
+              "answer": "Hydrox",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "What year were Oreo cookies introduced by Nabisco?",
+              "guess": "1975",
+              "answer": "1912",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Musicals",
+              "question": "Audrey Hepburn replaced the Tony-winning lead actress in what 1964 movie adaptation of a Broadway hit despite having to have her singing voice dubbed by Marnie Nixon?",
+              "guess": "White Christmas",
+              "answer": "My Fair Lady",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Words",
+              "question": "What word for an external free-standing building or standalone structure constructed as a monument and closing the burial chamber of deceased people derived of persian king one of seven wonders of the ancient world?",
+              "guess": "Mausoleum",
+              "answer": "Mausoleum",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Movies",
+              "question": "Xenomorphs are antagonists are what movie franchise?",
+              "guess": "Alien",
+              "answer": "Alien",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Botany",
+              "question": "What Spring flowering tree is tied to the crucifiction by blossoms shaped like a cross, indentations resembling nail marks, and a center like a crown of thorns?",
+              "guess": "Cherry Blossoms",
+              "answer": "Dogwood",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Comics",
+              "question": "What is the home planet of Vampirella?",
+              "guess": "Drakulon",
+              "answer": "Drakulon",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Music",
+              "question": "Before Miley Cyrus recorded Wrecking Ball, it was offered to which other singer?",
+              "guess": "Pink",
+              "answer": "Beyonce",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many Grammy awards has Beyonce won?",
+              "guess": "30",
+              "answer": "35",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Landmarks",
+              "question": "Of manmade landmark arches, this one is the tallest.",
+              "guess": "The Gateway Arch in St. Louis",
+              "answer": "The Gateway Arch in St. Louis",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Presidents",
+              "question": "Who was the first U.S. president to win the nobel peace prize?",
+              "guess": "Barack Obama",
+              "answer": "Theodore Roosevelt",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Olympics",
+              "question": "Prior to each Olympic game, the torch is lit in front of which Goddess' temple?",
+              "guess": "Athena",
+              "answer": "Hera",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "National Parks",
+              "guess": null,
+              "answer": "Arches, Theodore, Olympic",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many miles did the torch travel for the 2026 Olympics?",
+              "guess": "1420",
+              "answer": "7500",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Terms",
+              "question": "What is the two word term for something that has become the common everyday name for a product or service, meaning it cannot be protected or owned by a brand (ex. Kleenex or Band-Aid)",
+              "guess": "Trademark Washing",
+              "answer": "Generic Trademark",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Movies",
+              "question": "What actor did a cameo where he was unrecognizable as Les Grossman, a bald dancing studio head?",
+              "guess": "Paul Giamatti",
+              "answer": "Tom Cruise",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Geography",
+              "question": "Spanning southern Mongolia and NW China, what is the coldest non-polar desert on Earth?",
+              "guess": "Gobi Desert",
+              "answer": null,
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Architecture",
+              "question": null,
+              "guess": "1C 2D 3B 4F 5A 6E",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": -15.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 34
+        },
+        {
+          "team_name": "TNT",
+          "points": 83
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 78
+        },
+        {
+          "team_name": "Mini Hamps",
+          "points": 66
+        }
+      ]
+    },
+    {
+      "month": "June",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "Landmarks",
+              "question": "The Sistine Chapel was designed with rectangular dimensions specifically inspired by the biblical description of what temple in Jerusalem?",
+              "guess": "Kaaba",
+              "answer": "King Solomon's Temple",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": "Born Free, Call of the Wild, Free Willy, Roar"
+            },
+            {
+              "question_number": 2,
+              "category": "Movies",
+              "question": "Now considered a cult classic, and described as the most dangerous film ever made, or the most expensive home movie ever made, what 1981 adventure comedy starring Tippy Hendron and Null Marshall was noted for the number of attacks on cast and crew by untrained wild animals on set?",
+              "guess": "Roar",
+              "answer": "Roar",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Historical Documents",
+              "question": "when in the course of human events are the first words of what famous document",
+              "guess": "The Hitchhiker's Guide to the Galaxy",
+              "answer": "The Declaration of Indepence",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many men signed the declaration of independence?",
+              "guess": "28",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "People",
+              "question": "Long time Today show weatherman Willard Scott was also well known for donning a wig and makeup to come up with what corporation's mascot?",
+              "guess": "Quaker Oats",
+              "answer": "McDonalds",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Language",
+              "question": "When someone in England refers to the bonnet of a car, they are referring to the part an American would call a what?",
+              "guess": "Trunk",
+              "answer": "Hood",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 6,
+              "category": "Sports",
+              "question": "Of the 3 triple crown races in horse racing, which is the oldest?",
+              "guess": "Kentucky Derby",
+              "answer": "Belmont Stakes",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Headgear",
+              "guess": null,
+              "answer": "Wig, Bonnet, Crown",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "What year was the Belmont Stakes first run?",
+              "guess": "1720",
+              "answer": "1867",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Advertising",
+              "question": "What is the advertising mascot the Pillsbury dough boy's name?",
+              "guess": "Theodough",
+              "answer": "Poppin Fresh",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Music",
+              "question": "Musician Actor and Record Producer Austin Post is known by what name?",
+              "guess": "Post Malone",
+              "answer": "Post Malone",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Technology",
+              "question": "What was the title of the first commercial compact disk (CD), a rerelease of a 1978 Billy Joel album?",
+              "guess": "Piano Man",
+              "answer": "52nd Street",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Anatomy",
+              "question": "What word is used to refer to the bones in your fingers and toes?",
+              "guess": "Phalanges",
+              "answer": "Phalanges",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Literature",
+              "question": "What 1957 Ayn Rand novel and manifesto espoused libertarian ideology?",
+              "guess": "Atlas Shrugged",
+              "answer": "Atlas Shrugged",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Phrases",
+              "question": "What two word dismissive send off was first coined by rapper Ice Cube in the 1995 movie Friday?",
+              "guess": "Get Lost",
+              "answer": "Bye, Felicia!",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "What was the worldwide box office gross for the 1995 movie Friday?",
+              "guess": "8 million",
+              "answer": "28 million",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Classical Music",
+              "question": "Who composed the moonlight sonata?",
+              "guess": "Beethoven",
+              "answer": "Beethoven",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "State Capitals",
+              "question": "What state capital is highest state capital in elevation and oldest state capital in the United States? It may NOT have been a state capital the longest, but it is the oldest city that IS a state capital.",
+              "guess": "Concord",
+              "answer": "Santa Fe, New Mexico",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Places",
+              "question": "The music festival Coachella took place at what venue in 2026?",
+              "guess": "Coachella",
+              "answer": "Empire Polo Club",
+              "points_bet": 7.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Car Models made by Hyundai",
+              "guess": null,
+              "answer": "Sonata, Santa Fe, Venue",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "In 2026, the minimum price for an advanced sale general admission pass for a Coachella weekend was how much?",
+              "guess": "1350",
+              "answer": "649",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Video Games",
+              "question": "In 1991, who was Mario attempting to rescue in the game Super Mario World?",
+              "guess": "Yoshis",
+              "answer": "Princess Toadstool",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Television",
+              "question": "What was the catchphrase made famous by the character Joe Friday on the television show Dragnet?",
+              "guess": "Cowabunga",
+              "answer": "Just the facts!",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Slang",
+              "question": "What were some millenials nicknamed, referencing them as adult children who returned to their parent's home for an indefinite time?",
+              "guess": "NEET",
+              "answer": "Boomerang Kids",
+              "points_bet": 7.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Cities",
+              "question": null,
+              "guess": "C, E, D, A, B",
+              "answer": null,
+              "points_bet": 15.0,
+              "points_earned": -15.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 29
+        },
+        {
+          "team_name": "TNT",
+          "points": 69
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 73
+        },
+        {
+          "team_name": "Mini Hamps",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "month": "July",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "Crime & Punishment",
+              "question": "HH Holmes built a labrithyne building dubbed the murder castle, acid vats, disecting table and basement crematoriums in what city",
+              "guess": "Chicago",
+              "answer": "Chicago",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": "Harper's Bazaar, Life, Parade, Vanity Fair"
+            },
+            {
+              "question_number": 2,
+              "category": "Phrases",
+              "question": "What phrase was coined by the Roman poet Juvenal to describe the two things the Roman population traded freedom and political involvement for?",
+              "guess": "Quid pro quo",
+              "answer": "Bread and circuses",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Geography",
+              "question": "What is the largest lake in the world?",
+              "guess": "Lake Michigan",
+              "answer": "Caspian Sea",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "What is the surface area of the caspian sea in square miles?",
+              "guess": "1600 square miles",
+              "answer": "143,244 square miles",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Magazines",
+              "question": "What magzine was once the most widely read magazine in the US and was distributed via Sunday newspapers until November 13, 2022?",
+              "guess": "Life",
+              "answer": "Parade",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Military",
+              "question": "In 1967, the United States technical research ship Liberty was attacked by jet fighters by what nation?",
+              "guess": "North Korea",
+              "answer": "Israel",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 6,
+              "category": "Food",
+              "question": "What kind of apple pie comes in two varieties: crumb top and strussel top, even though in the US it refers to the crumb top variety?",
+              "guess": "Dutch Apple Pie",
+              "answer": null,
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "4th of July / Independence Day",
+              "guess": null,
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "Originating in England, the earliest recipies for Apple Pie are from what century?",
+              "guess": "14th century",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Movies",
+              "question": "What 2025 supernatural horror movie tells the story through the perspective of a pet dog?",
+              "guess": "Good Boy",
+              "answer": "Good Boy",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Anatomy",
+              "question": "Sphenopalatin ganglionruralgia is a medical term for what common painful yet harmless condition?",
+              "guess": "Brain freeze",
+              "answer": "Brain freeze",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Toys",
+              "question": "Choking hazard warning labels began to be placed on toys after a 4 year old boy choked to death on a missle fired by a colonial viper toy inspired by what TV series?",
+              "guess": "G.I. Joe",
+              "answer": "Battlestar Galactica",
+              "points_bet": 1.0,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Lyrics",
+              "question": "What 1995 song by the band Everclear starts with the lyrics \"I am still livng with your ghost, lonely and dreaming of the west coast, I don't want to be your downtime, I don't want to be your stupid game\"?",
+              "guess": "Pumped Up Kicks",
+              "answer": "Santa Monica",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Comics",
+              "question": "Debuting during the Death of Superman storyline, John Henry Irons has adopted the identity of what superhero?",
+              "guess": "Cyborg Superman",
+              "answer": "Steel",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Current Events",
+              "question": "On March 4th, 2026, the US Navy sank the Iranian ship IRS Dina with a Mark 48, which is what kind of weapon that has not been used by the US to sink an enemy ship since WWII?",
+              "guess": "Torpedo",
+              "answer": "Torpedo",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Famous Piers",
+              "guess": null,
+              "answer": "Santa Monica, Navy, Steel",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "The total number of current active ships in the US Navy battleforce is how many ships?",
+              "guess": "3420",
+              "answer": "291",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Children's Books",
+              "question": "What family does Mary Poppins go to work for in the classic book?",
+              "guess": "Andrews",
+              "answer": "The Banks Family",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Internet",
+              "question": "What does the acronym TL;DR mean?",
+              "guess": "Too long; Didn't read",
+              "answer": "Too long; Didn't read",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Art",
+              "question": "What French artist is best known for his portraits of ballerinas?",
+              "guess": "Rembrandt",
+              "answer": "Degas",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "In what year was Edgar Degas born?",
+              "guess": "1820",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Toys",
+              "question": "What toyline from Hasbro featured spinning tops with names like Drego, Storm Pegasus, and Dark Wolf?",
+              "guess": "Beyblade",
+              "answer": "Beyblade",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Books",
+              "question": "What 1969 anti-war science fiction novel by Kurt Vonnegut features a protagonist called Billy Pilgrim?",
+              "guess": "IDK",
+              "answer": "Slaughterhouse 5",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Astronomy",
+              "question": "How many stars make up the big dipper?",
+              "guess": "9",
+              "answer": "7",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Literature",
+              "question": null,
+              "guess": "1B 2A 3E 4D 5C",
+              "answer": "D,A,B,E,C",
+              "points_bet": 15.0,
+              "points_earned": -15.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 35
+        },
+        {
+          "team_name": "TNT",
+          "points": 70
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 63
+        },
+        {
+          "team_name": "Mini Hamps",
+          "points": 57
+        }
+      ]
+    },
+    {
+      "month": "August",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "Movies",
+              "question": "What singer and television star was originally offered the role of Sandy in the movie Grease, but turned it down because she did not like the character transforming into a bad girl to get a boy?",
+              "guess": "Dolly Parton",
+              "answer": "Marie Osment",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": "Samuel Adams, Crispus Attucks, Nathan Hale, Paul Revere"
+            },
+            {
+              "question_number": 2,
+              "category": "Common Bonds",
+              "question": "What word is used for a single affluent often sexually successful young man and a particle created when a hole is punched through a piece of paper or cardstock?",
+              "guess": "Stud",
+              "answer": "Chad",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Science!",
+              "question": "What element was responsible for the vibrant red orange color for fiesta wear in China  from 1936 to 1972, although manufacturing was suspended during WWII?",
+              "guess": "Iodine",
+              "answer": "Uranium",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": "6, 3, 1"
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Countries",
+              "guess": "Grease, Chad, China",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": "7. 5. 2"
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "What is the atomic number of Uranium?",
+              "guess": "72",
+              "answer": "92",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Space!",
+              "question": "What Russian cosmonaut was the first person to journey into outer space during the first successful crewed space flight?",
+              "guess": "Yuri Gargarian",
+              "answer": "Yuri Gagaron",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": "Bonus - 1 point"
+            },
+            {
+              "question_number": 5,
+              "category": "Phrases",
+              "question": "What phrase meaning \"complete freedom\", \"full power\", and \"total choice\", comes from the French words meaning \"Blank card\" or \"Blank Paper?",
+              "guess": "Carte blanc",
+              "answer": "Carte blanc",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": "Theme - 2 point"
+            },
+            {
+              "question_number": 6,
+              "category": "Automobiles",
+              "question": "What modern automobile company was formed from the remnants of the Henry Ford company when he left after a dispute with his investors?",
+              "guess": "Cadillac",
+              "answer": "Cadillac",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "Starting MSRP for 2026 Cadillac Escalade is how much?",
+              "guess": "69500",
+              "answer": "93995",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Religion",
+              "question": "Not to be confused with voodoo, what Afro-carribean religion characterized by syncretism, oreishas, and initiation, was developed in Cuba as enslaved Yoruba people blended their traditions with Roman Catholicism?",
+              "guess": "Santeria",
+              "answer": "Santeria",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Music",
+              "question": "Getting married and having a son inspired what singer songwriter to write the song \"Girl on Fire\"?",
+              "guess": "Alicia Keys",
+              "answer": "Alicia Keys",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Product Fads",
+              "question": "What heavily advertised 1990s product was essentially a wearable blanket with armholes?",
+              "guess": "Snuggie",
+              "answer": "Snuggie",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Names",
+              "question": "The state of Virginia is named after who?",
+              "guess": "Queen Elizabeth I",
+              "answer": "Queen Elizabeth I",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Terms",
+              "question": "Recruitment week, the structured process at the start of a college term where students evaluate and join Greek life frats and sororities, through mutual selection events, is also known by what more common name?",
+              "guess": "Rush",
+              "answer": "Rush",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "History",
+              "question": "Due to his death in the Boston Massacre, who is generally regarded as the first death of the American Revolution?",
+              "guess": "Crispus Attucks",
+              "answer": "Crispus Attucks",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Rock Bands",
+              "guess": "Queen, Rush, Boston",
+              "answer": "Queen, Rush, Boston",
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "The University of Illinois Urbana Champagne is generally regarded as having the largest Greek system in the United States. How many frats and sororities does it have?",
+              "guess": "42",
+              "answer": "91",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Crime and Punishment",
+              "question": "New York serial killer David Berkowitz was known by what nickname based on a letter he left by some of his victims?",
+              "guess": "Son of Sam",
+              "answer": "Son of Sam",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Agriculture",
+              "question": "The term \"viticulture\" refers to the growing of what crop?",
+              "guess": "Legumes",
+              "answer": "Grapes",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Comics",
+              "question": "Created by Chester Gould, what comic strip detective had enemies such as Prune Face, Flat Top, and Big Boy Caprice?",
+              "guess": "Dick Tracy",
+              "answer": "Dick Tracy",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "In what year did the first Dick Tracy comic strip run?",
+              "guess": "1945",
+              "answer": "1931",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Medicine",
+              "question": "What name is salicylic acid better known by?",
+              "guess": "BHA",
+              "answer": "Aspirin (EDIT: Everyone got points for this question)",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Opera",
+              "question": "Which Virdi Opera is set in Egypt?",
+              "guess": "Arabian Nights",
+              "answer": "Aida",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Food",
+              "question": "What vegetable is commonly found in Spanakopita Pie?",
+              "guess": "Spinach",
+              "answer": "Spinach",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": null,
+              "question": null,
+              "guess": "1F 2T 3F 4F 5T 6F",
+              "answer": null,
+              "points_bet": 12.0,
+              "points_earned": -12.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Awards",
+              "question": null,
+              "guess": null,
+              "answer": null,
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 54
+        },
+        {
+          "team_name": "TNT",
+          "points": 46
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 77
+        },
+        {
+          "team_name": "Mini Hamps",
+          "points": 82
+        }
+      ]
+    },
+    {
+      "month": "October",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "Mythology",
+              "question": "Who was the roman goddess of fruitful abundance and plenty?",
+              "guess": "Pomona",
+              "answer": "Pomona",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": "Ceres, Flora, Juno, Pomona,"
+            },
+            {
+              "question_number": 2,
+              "category": "History",
+              "question": "What newspaper for the US military was first published in 1861 and has continued off and on since then?",
+              "guess": "Cincinnati Enquirer",
+              "answer": "Stars and Stripes",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Companies",
+              "question": "What car company's logo is meant to represent a customer and a company representative shaking hands?",
+              "guess": "Toyota",
+              "answer": "Hyndai",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": "6, 3, 1"
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "In what year was Hyundai motors founded?",
+              "guess": "1942",
+              "answer": "1967",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": "7. 5. 2"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Countries",
+              "question": "What current country was known as East Pakistan prior to becoming independent in 1971?",
+              "guess": "Bangladesh",
+              "answer": "Bangladesh",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Opera",
+              "question": "What composer wrote the opera \"The Fleetermouse\"?",
+              "guess": "Andrew Lloyd Webber",
+              "answer": "Johan Strauss II",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": "Bonus - 1 point"
+            },
+            {
+              "question_number": 6,
+              "category": "Landmarks",
+              "question": "The Brooklyn bridge crosses what river?",
+              "guess": "Hudson River",
+              "answer": "East River",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": "Theme - 2 point"
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many feet long is the longest span of the Brooklyn bridge?",
+              "guess": "300 feet",
+              "answer": "1595.5 feet",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Movies",
+              "question": "What television star was originally offered the role of Danny in the movie Grease, but turned it down for fear of being typecast?",
+              "guess": "Henry Winkler",
+              "answer": "Henry Winkler",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Food",
+              "question": "In Caribbean and Southern cooking, what is the name of the intensely dark bittersweet condiment made by deliberately burning sugar that is used to give a rich color and flavor to oxtails and stews?",
+              "guess": "Molasses",
+              "answer": "Browning Sauce",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Horseracing",
+              "question": "What colt holds the record for the fastest times in all 3 triple crown races?",
+              "guess": "Seabiscuit",
+              "answer": "Secretariat",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Gun Manufacturers",
+              "guess": null,
+              "answer": "Henry, Caribbean, Colt",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Current Events",
+              "question": "What thrift shop rapper was controversely dropped from Ed Sheeran's tour?",
+              "guess": "Macklemore",
+              "answer": "Macklemore",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Sports",
+              "question": "Name 2 of the 3 NFL quarterbacks to start multiple Superbowls without ever winning one",
+              "guess": "Jim Kelly and Fran Tarkenton",
+              "answer": "Jim Kelly and Fran Tarkenton",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Books",
+              "question": "What author has held the #1 spot on the New York Times best seller list the most times?",
+              "guess": "James Patterson",
+              "answer": "James Patterson",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many times has a James Patterson best seller held the #1 position on the NYT Best Seller list?",
+              "guess": "167",
+              "answer": "67",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Animals",
+              "question": "What is the name for an interconnected network of rabbit holes?",
+              "guess": "Hovel",
+              "answer": "Warren",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Comics",
+              "question": "Created by Mort Walker, what comic strip depicting life in the US army has run since 1950?",
+              "guess": "G.I. Joe",
+              "answer": "Beetle Bailey",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Nature",
+              "question": "The Siorocco, a Mediterranean wind, that can reach hurricane speeds in North Africa and Southern Europe originates where?",
+              "guess": "Indian Ocean",
+              "answer": "Sahara Desert",
+              "points_bet": 7.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Volkswaggen Car Models",
+              "guess": "Rabbit, Beetle, Siorocco",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many square miles does the Sahara Desert span?",
+              "guess": "9,144,576 square miles",
+              "answer": "3.6 million square miles",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Geography",
+              "question": "What mountain range divides Europe and Asia?",
+              "guess": "Ural Mountains",
+              "answer": "Ural Mountains",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "People",
+              "question": "What gang was rapper Snoop Dogg part of earlier in his life?",
+              "guess": "Crips",
+              "answer": "Crips",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Lyrics",
+              "question": "What 2003 hit song features the lyrics \"Shake it like a Polaroid picture?\"",
+              "guess": "Hey Ya by Outkast",
+              "answer": "Hey Ya by Outkast",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": null,
+              "question": null,
+              "guess": "1E 2F 3C 4D 5B 6A",
+              "answer": "1E 2F 3C 4A 5B 6D",
+              "points_bet": 0.0,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 46
+        },
+        {
+          "team_name": "TNT",
+          "points": 58
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 46
+        },
+        {
+          "team_name": "Mini Hamps",
+          "points": 74
+        }
+      ]
+    },
+    {
+      "month": "November",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "Cars",
+              "question": "What automobiles name is a portmanteau of the names of a large carnivorous feline and a reptile?",
+              "guess": "Panther",
+              "answer": "Tiguan",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": "Basil-Hayden, Blantons, Buffalo Trace, Bulleit"
+            },
+            {
+              "question_number": 2,
+              "category": "Current Events",
+              "question": "Hayley Williams has been in the news recently after expressing strong political and social justice sentiments during the concerts of what band that she fronts?",
+              "guess": "Paramore",
+              "answer": "Paramore",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Magazines",
+              "question": "Miss magazine was founded by what recently deceased American journalist and social movement activist?",
+              "guess": "Gloria Steinem",
+              "answer": "Gloria Steinem",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": "6, 3, 1"
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "The first standalone issue of Miss magazine was published in what year?",
+              "guess": "1969",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": "7. 5. 2"
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Common Bonds",
+              "question": "Davigh Chase who played Samara the creepy girl who comes out of the television in The Ring provided the voice for what Disney animated character?",
+              "guess": "Lilo",
+              "answer": "Lilo",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Movies",
+              "question": "What American songwriter, actor, filmmaker, liberetist, and producer, created musical numbers for the film Moana, Vivo, and Encanto?",
+              "guess": "Lin-Manuel Miranda",
+              "answer": "Lin-Manuel Miranda",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": "Bonus - 1 point"
+            },
+            {
+              "question_number": 6,
+              "category": "Television",
+              "question": "Insomnia Café was the original working title for what TV sitcom?",
+              "guess": "Friends",
+              "answer": "Friends",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": "Theme - 2 point"
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many regular episodes of Friends were made?",
+              "guess": "264",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": "4 points for each bonus question"
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Fashion",
+              "question": "A series of riots that occurred in Los Angeles in June in 1943 were disturbances that occurred between US service men and young latino and Mexican American men dressed with what fashion item?",
+              "guess": "Leather Jackets",
+              "answer": "Zoot Suit",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "Cartoons",
+              "question": "I yam what I yam is a catchphrase and song associated with what cartoon character?",
+              "guess": "Porky Pig",
+              "answer": "Popeye the Sailor Man",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Literature",
+              "question": "What satirical novel by the English author William Makepeace Zachary takes its name from the book Pilgrim's Progress?",
+              "guess": "Gulliver's Travels",
+              "answer": "Vanity Fair",
+              "points_bet": 6.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": null,
+              "guess": "Thanksgiving",
+              "answer": "Dressing, Yam, Pilgrim",
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "People",
+              "question": "What actress and former model plays Number 1, the first officer on Star Trek Strange New Worlds, and played the shapeshifter Mystique in the original X-Men movies?",
+              "guess": "Rebecca Romijn",
+              "answer": "Rebecca Romijn",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Music",
+              "question": "Christopher George Latore Wallace, a rapper who was considered a likely suspect in the killing of Tupac Shakur, performed under what name?",
+              "guess": "Biggie Smalls",
+              "answer": "The Notorious B.I.G.",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Books",
+              "question": "Consisting of 435 hand colored lifesized prints, the birds of America was created by what naturalist and painter?",
+              "guess": "Audubon",
+              "answer": "John Audubon",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Alfred Hitchcock Movies",
+              "guess": null,
+              "answer": "Rebecca, Notorious, The Birds",
+              "points_bet": null,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "In what year was John Audubon born?",
+              "guess": "1890",
+              "answer": "1785",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Psychology",
+              "question": "Samhainophobia is the fear of what?",
+              "guess": "Halloween",
+              "answer": "Halloween",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "History",
+              "question": "What was the name given to the 3 wars between Rome and Carthage?",
+              "guess": "Punic Wars",
+              "answer": "Punic Wars",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "People",
+              "question": "What American actor and makeup artist was known by the nickname The Man of 1000 Faces?",
+              "guess": "The guy who hosted the hit special effects competition show Face Off",
+              "answer": "Lon Cheney Sr.",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "According to IMDB, how many total film credits does Lon Cheney Sr. have?",
+              "guess": "250",
+              "answer": "260",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "Food",
+              "question": "What makes dressing different than stuffing?",
+              "guess": "Dressing is not inside the turkey",
+              "answer": "Dressing is not inside the turkey",
+              "points_bet": 2.0,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Alcohol",
+              "question": "What bourbon brand features bottle tops that depict a horse in various poses and includes a small letter from the brand's name on the cap?",
+              "guess": "Blantons",
+              "answer": "Blantons",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Classical Music",
+              "question": "Which of Beethoven's symphonies is known as the victory symphony?",
+              "guess": "Second Symphony",
+              "answer": "Fifth Symphony",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": null,
+              "question": null,
+              "guess": "1A 2E 3D 4C 5B",
+              "answer": "1B 2A 3D 4C 5E",
+              "points_bet": 0.0,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 61
+        },
+        {
+          "team_name": "TNT",
+          "points": 76
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 58
+        },
+        {
+          "team_name": "Mini Hamps",
+          "points": null
+        }
+      ]
+    },
+    {
+      "month": "December",
+      "rounds": [
+        {
+          "round": 1,
+          "items": [
+            {
+              "question_number": 1,
+              "category": "States",
+              "question": "What state was the last founded of the original 13 British colonies?",
+              "guess": "Georgia",
+              "answer": "Georgia",
+              "points_bet": 1.0,
+              "points_earned": 1.0,
+              "hint": "The Mary Tyler Moore Show, Mayberry RFD, ThirdRock from the Sun, WKRP in Cincinnati"
+            },
+            {
+              "question_number": 2,
+              "category": "Music",
+              "question": "Founded in 1982, what rock band consists of members Flea, Anthony Kiedis, Chad Smith, and John Frushianti?",
+              "guess": "Red Hot Chili Peppers",
+              "answer": "Red Hot Chili Peppers",
+              "points_bet": 3.0,
+              "points_earned": 3.0,
+              "hint": null
+            },
+            {
+              "question_number": 3,
+              "category": "Television",
+              "question": "On what classic sitcom does a helicopter turkey drop go disasterously wrong resulting in turkeys hitting the ground like sacks of wet cement?",
+              "guess": "WKRP in Cincinnati",
+              "answer": "WKRP in Cincinnati",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Georgia, Chile, Turkey, Chad",
+              "guess": null,
+              "answer": "Countries",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many episodes of WKRP in Cincinnati were made?",
+              "guess": "169",
+              "answer": "90",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "items": [
+            {
+              "question_number": 4,
+              "category": "Ballet",
+              "question": "The characters of Odette and Odele, often played by the same ballerina, appear in what ballet?",
+              "guess": "Swan Lake",
+              "answer": null,
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 5,
+              "category": "Common Bonds",
+              "question": "What name is shared between a popular candy and a type of English lawn bowling?",
+              "guess": "Bocce",
+              "answer": "Skittles",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 6,
+              "category": "Literature",
+              "question": "What literary detective had an obituary in the New York Times following his fictional death?",
+              "guess": "Sherlock Holmes",
+              "answer": "Hercule Poirot",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many total novels did Agatha Christie write?",
+              "guess": "42",
+              "answer": "72",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "items": [
+            {
+              "question_number": 7,
+              "category": "Celebrities",
+              "question": "American actress and dancer Cassandra Peterson is better known as what iconic character that she created?",
+              "guess": "Sia",
+              "answer": "Elvira",
+              "points_bet": 1.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 8,
+              "category": "History",
+              "question": "What was the name of an English countryhouse and estate that became the principal center of allied code breaking during the second World War?",
+              "guess": "Bletchley Park",
+              "answer": "Bletchley Park",
+              "points_bet": 6.0,
+              "points_earned": 6.0,
+              "hint": null
+            },
+            {
+              "question_number": 9,
+              "category": "Advertising",
+              "question": "The character of Grimace used in McDonalds advertising along with Ronald McDonald was recently revealed to represent a gigantic what?",
+              "guess": "Chicken nugget",
+              "answer": "Taste bud",
+              "points_bet": 3.0,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "items": [
+            {
+              "question_number": 10,
+              "category": "Terms",
+              "question": "As Beavis from Beavis and Butthead right now, what is the term hole bored into a barrel or cast to empty or fill its contents?",
+              "guess": "bunghole",
+              "answer": "bunghole",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 11,
+              "category": "Musicals",
+              "question": "What song from the stage musical Grease was sung by a different character in the movie due to its star's demand?",
+              "guess": "Greased Lightning",
+              "answer": "Greased Lightning",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 12,
+              "category": "Geography",
+              "question": "Baku is the lowest lying national capital in the world. What country is it the capital of?",
+              "guess": "Madagascar",
+              "answer": "Azerbaijan",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many feet below sea level is Baku?",
+              "guess": "420 feet",
+              "answer": "92",
+              "points_bet": null,
+              "points_earned": 1.0,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "items": [
+            {
+              "question_number": 13,
+              "category": "Astronomy",
+              "question": "Which planet in our solar system is tilted on its side relative to the Sun, given birth to high wind speed storms?",
+              "guess": "Neptune",
+              "answer": "Neptune",
+              "points_bet": 7.0,
+              "points_earned": 7.0,
+              "hint": null
+            },
+            {
+              "question_number": 14,
+              "category": "Cars",
+              "question": "Started by General Motors in 1985, what brand was marketed as a different kind of car company with a revolutionary no haggle approach and ceased production in 2009?",
+              "guess": "Pontiac",
+              "answer": "Saturn",
+              "points_bet": 5.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 15,
+              "category": "Sports",
+              "question": "Diana Taurasi played her entire 20 year career with one team in what professional league?",
+              "guess": "Women's Softball League",
+              "answer": "WNBA",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Theme",
+              "question": "Roman Gods",
+              "guess": "Diana, Neptune, Saturn",
+              "answer": null,
+              "points_bet": null,
+              "points_earned": 2.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": "Bonus",
+              "question": "How many points did Diana Taurasi score in her WNBA career?",
+              "guess": "6069",
+              "answer": "10646",
+              "points_bet": null,
+              "points_earned": null,
+              "hint": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "items": [
+            {
+              "question_number": 16,
+              "category": "People",
+              "question": "What film actress codeveloped a frequency hopping radio guidance system during WWII with composer George Anthel to keep torpedo control signals from being intercepted or jammed, a concept that laid the groundwork for wireless spread technologies?",
+              "guess": "Greta Garbo",
+              "answer": "Hedy Lamar",
+              "points_bet": 7.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": 17,
+              "category": "Health",
+              "question": "A 1918 to 1920 pandemic that infected an estimated 500 million people with fatalities estimated between 17mil to 20mil people worldwide was commonly known by what name?",
+              "guess": "Spanish flu",
+              "answer": "Spanish flu",
+              "points_bet": 5.0,
+              "points_earned": 5.0,
+              "hint": null
+            },
+            {
+              "question_number": 18,
+              "category": "Professional Wrestling",
+              "question": "What was the name of the professional wrestling stable that originally featured Ric Flair, Tali Blanchard, Oly Anderson, and Arn Anderson?",
+              "guess": "Evolution",
+              "answer": "The Four Horsement",
+              "points_bet": 2.0,
+              "points_earned": 0.0,
+              "hint": null
+            },
+            {
+              "question_number": null,
+              "category": null,
+              "question": null,
+              "guess": "1E 2A 3D 4F 5C 6B",
+              "answer": null,
+              "points_bet": 0.0,
+              "points_earned": 0.0,
+              "hint": null
+            }
+          ]
+        }
+      ],
+      "standings": [
+        {
+          "team_name": "Crossover Episode",
+          "points": 59
+        },
+        {
+          "team_name": "TNT",
+          "points": 80
+        },
+        {
+          "team_name": "Team Wenke",
+          "points": 40
+        },
+        {
+          "team_name": "Mini Hamps",
+          "points": 60
+        },
+        {
+          "team_name": "6, 3, 1",
+          "points": null
+        },
+        {
+          "team_name": "7. 5. 2",
+          "points": null
+        },
+        {
+          "team_name": "Bonus - 1 point",
+          "points": null
+        },
+        {
+          "team_name": "Theme - 2 point",
+          "points": null
+        },
+        {
+          "team_name": "4 points for each half time answer + 1 point if all are correct",
+          "points": null
+        }
+      ]
+    }
+  ]
+}
